@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>بيانات الطلاب</title>
+
+<style>
+body{
+    font-family:Arial;
+    background:#f3f5f9;
+    padding:30px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:#0d6efd;
+    color:white;
+}
+
+th,td{
+    padding:12px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+button{
+    margin-top:20px;
+    padding:15px 30px;
+    background:#25D366;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+</style>
+
+</head>
+<body>
+
+<h2>📚 بيانات الطلاب</h2>
+
+<table>
+
+<tr>
+    <th>اسم الطالب</th>
+    <th>رقم ولي الأمر</th>
+    <th>الحضور</th>
+    <th>الواجب</th>
+    <th>الدرجة</th>
+    <th>الملاحظات</th>
+</tr>
+
+{% for student in students %}
+
+<tr>
+<td>{{ student["Student Name"] }}</td>
+<td>{{ student["Mother Phone"] }}</td>
+<td>{{ student["Attendance"] }}</td>
+<td>{{ student["Homework"] }}</td>
+<td>{{ student["Grade"] }}</td>
+<td>{{ student["Notes"] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<button>
+📲 إرسال المتابعة
+</button>
+
+</body>
+</html
